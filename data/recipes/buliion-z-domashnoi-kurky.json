@@ -1,0 +1,232 @@
+{
+  "id": "buliion-z-domashnoi-kurky",
+  "title": "Бульйон з домашньої курки (мультиварка)",
+  "category": "multicooker",
+  "description": "Прозорий золотистий бульйон із домашньої курки з овочами та прянощами, зварений під тиском у Ninja Foodi SmartLid OL650EU. Подається в горнятку або з вермішеллю та свіжою зеленню.",
+  "servings": 6,
+  "prepMinutes": null,
+  "cookMinutes": null,
+  "difficulty": "easy",
+  "tags": [
+    "бульйон",
+    "курка",
+    "суп",
+    "перша страва"
+  ],
+  "ingredients": [
+    {
+      "name": "Курка домашня",
+      "amount": 1,
+      "unit": "тушка",
+      "note": "близько 1 кг"
+    },
+    {
+      "name": "Вода холодна",
+      "amount": 2,
+      "unit": "л",
+      "note": null
+    },
+    {
+      "name": "Вода холодна (для освітлення)",
+      "amount": 50,
+      "unit": "мл",
+      "note": null
+    },
+    {
+      "name": "Сіль",
+      "amount": 1,
+      "unit": "ст. л.",
+      "note": "неповна"
+    },
+    {
+      "name": "Морква",
+      "amount": 1,
+      "unit": "шт.",
+      "note": null
+    },
+    {
+      "name": "Цибуля з лушпинням",
+      "amount": 1,
+      "unit": "шт.",
+      "note": null
+    },
+    {
+      "name": "Цибуля почищена",
+      "amount": 1,
+      "unit": "шт.",
+      "note": null
+    },
+    {
+      "name": "Лавровий лист",
+      "amount": 2,
+      "unit": "шт.",
+      "note": null
+    },
+    {
+      "name": "Перець чорний горошком",
+      "amount": 6,
+      "unit": "горошин",
+      "note": null
+    },
+    {
+      "name": "Перець духмяний",
+      "amount": 4,
+      "unit": "горошини",
+      "note": null
+    },
+    {
+      "name": "Листя петрушки",
+      "amount": null,
+      "unit": null,
+      "note": "пошаткувати"
+    },
+    {
+      "name": "Вермішель варена",
+      "amount": null,
+      "unit": null,
+      "note": "для подачі, за бажанням"
+    },
+    {
+      "name": "Перець чорний мелений",
+      "amount": null,
+      "unit": null,
+      "note": "для подачі"
+    },
+    {
+      "name": "Зелень свіжа",
+      "amount": null,
+      "unit": null,
+      "note": "для подачі"
+    }
+  ],
+  "steps": [
+    {
+      "stage": "Етап 1. Підготовка",
+      "text": "Просмалити тушку домашньої курочки на вогні й вимочити в холодній воді пару годин.",
+      "mode": null,
+      "temperature": null,
+      "pressure": null,
+      "minutes": null,
+      "note": "Час: пару годин (очікування, не активна робота).",
+      "verified": true
+    },
+    {
+      "stage": "Етап 1. Підготовка",
+      "text": "Розрізати курку на порційні шматочки.",
+      "mode": null,
+      "temperature": null,
+      "pressure": null,
+      "minutes": null,
+      "verified": true
+    },
+    {
+      "stage": "Етап 1. Підготовка",
+      "text": "Моркву почистити. Одну цибулину помити й лишити в лушпинні, другу почистити й просмалити на вогні.",
+      "mode": null,
+      "temperature": null,
+      "pressure": null,
+      "minutes": null,
+      "note": "Цибуля з лушпинням дає бульйону золотистий колір, а просмалена — гарний смак і прозорість.",
+      "verified": true
+    },
+    {
+      "stage": "Етап 2. Піна",
+      "text": "Покласти курку в чашу й залити холодною водою.",
+      "mode": null,
+      "temperature": null,
+      "pressure": null,
+      "minutes": null,
+      "note": "Разом з овочами не перевищуй лінію PRESSURE MAX; рідини має бути щонайменше 250 мл.",
+      "verified": true
+    },
+    {
+      "stage": "Етап 2. Піна",
+      "text": "Нагрівати з відкритою кришкою, не допускаючи сильного кипіння, інакше бульйон буде каламутний.",
+      "mode": "Sear/Sauté",
+      "temperature": "Hi 5",
+      "pressure": null,
+      "minutes": null,
+      "note": "Таймера в Sear/Sauté немає: стеж за чашею.",
+      "verified": false
+    },
+    {
+      "stage": "Етап 2. Піна",
+      "text": "Щойно вода почне кипіти, долити 50 мл холодної води, зменшити нагрів і одразу зібрати всю піну.",
+      "mode": "Sear/Sauté",
+      "temperature": "LO 1",
+      "pressure": null,
+      "minutes": null,
+      "verified": false
+    },
+    {
+      "stage": "Етап 2. Піна",
+      "text": "Додати сіль, злегка перемішати й знову зібрати всю піну. Вимкнути режим кнопкою START/STOP.",
+      "mode": null,
+      "temperature": null,
+      "pressure": null,
+      "minutes": null,
+      "verified": true
+    },
+    {
+      "stage": "Етап 3. Варіння під тиском",
+      "text": "Додати моркву та обидві цибулини.",
+      "mode": null,
+      "temperature": null,
+      "pressure": null,
+      "minutes": null,
+      "verified": true
+    },
+    {
+      "stage": "Етап 3. Варіння під тиском",
+      "text": "Закрити кришку й готувати під тиском.",
+      "mode": "Pressure Cook",
+      "temperature": null,
+      "pressure": "High (HI)",
+      "minutes": 45,
+      "minutesMax": 60,
+      "valve": "SEAL",
+      "note": "Повзунок SmartLid — у положенні PRESSURE. Старшій курці потрібно більше часу.",
+      "verified": false
+    },
+    {
+      "stage": "Етап 3. Варіння під тиском",
+      "text": "Дати тиску знизитися природним чином, доки кришка не розблокується.",
+      "mode": "Natural Release",
+      "temperature": null,
+      "pressure": null,
+      "minutes": 20,
+      "note": "Щонайменше 20 хв. Швидко тиск не скидай. Кришку відкривай, нахиляючи від себе.",
+      "verified": false
+    },
+    {
+      "stage": "Етап 3. Варіння під тиском",
+      "text": "Перевірити готовність: м'ясо починає відділятися від кісток.",
+      "mode": null,
+      "temperature": null,
+      "pressure": null,
+      "minutes": null,
+      "verified": true
+    },
+    {
+      "stage": "Етап 3. Варіння під тиском",
+      "text": "Додати пошатковане листя петрушки, лавровий лист, чорний і духмяний перець, накрити й дати настоятися.",
+      "mode": null,
+      "temperature": null,
+      "pressure": null,
+      "minutes": 10,
+      "note": "Час: 10 хв.",
+      "verified": true
+    },
+    {
+      "stage": "Етап 4. Подача",
+      "text": "Налити бульйон у горнятко або в миску з вареною вермішеллю, посипати чорним меленим перцем і свіжою зеленню.",
+      "mode": null,
+      "temperature": null,
+      "pressure": null,
+      "minutes": null,
+      "verified": true
+    }
+  ],
+  "tips": [],
+  "image": "images/buliion-z-domashnoi-kurky.jpg"
+}

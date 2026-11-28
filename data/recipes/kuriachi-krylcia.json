@@ -1,0 +1,188 @@
+{
+  "id": "kuriachi-krylcia",
+  "title": "Курячі крильця в медово-соєвому маринаді з гострим томатним соусом",
+  "category": "multicooker",
+  "description": "Крильця в маринаді з соєвого соусу, меду й часнику, приготовані в режимі Air Fry у Ninja Foodi SmartLid OL650EU. Подаються з гострим томатним соусом.",
+  "servings": 4,
+  "prepMinutes": null,
+  "cookMinutes": null,
+  "difficulty": "easy",
+  "tags": [
+    "курка",
+    "крильця",
+    "соєвий соус",
+    "мед",
+    "закуска"
+  ],
+  "ingredients": [
+    {
+      "name": "Крильця курячі",
+      "amount": 1,
+      "unit": "кг",
+      "note": null
+    },
+    {
+      "name": "Соєвий соус",
+      "amount": 5,
+      "unit": "ст. л.",
+      "note": null
+    },
+    {
+      "name": "Мед",
+      "amount": 2,
+      "unit": "ст. л.",
+      "note": null
+    },
+    {
+      "name": "Часник (для маринаду)",
+      "amount": 4,
+      "unit": "зубчики",
+      "note": null
+    },
+    {
+      "name": "Сіль, перець (для крилець)",
+      "amount": null,
+      "unit": null,
+      "note": "за смаком"
+    },
+    {
+      "name": "Масло вершкове",
+      "amount": 50,
+      "unit": "г",
+      "note": "для соусу"
+    },
+    {
+      "name": "Томатна паста",
+      "amount": 50,
+      "unit": "г",
+      "note": null
+    },
+    {
+      "name": "Цукор коричневий",
+      "amount": 30,
+      "unit": "г",
+      "note": null
+    },
+    {
+      "name": "Сіль (для соусу)",
+      "amount": 0.33,
+      "unit": "ч. л.",
+      "note": "1/3 ч. л. або за смаком"
+    },
+    {
+      "name": "Перець гострий",
+      "amount": null,
+      "unit": null,
+      "note": "за смаком"
+    },
+    {
+      "name": "Часник (для соусу)",
+      "amount": 1,
+      "unit": "зубчик",
+      "note": null
+    },
+    {
+      "name": "Перець чорний мелений",
+      "amount": null,
+      "unit": null,
+      "note": "за смаком"
+    }
+  ],
+  "steps": [
+    {
+      "stage": "Етап 1. Маринування",
+      "text": "Крильця промокнути паперовим рушником. Витиснути часник і змішати з соєвим соусом, медом і перцем.",
+      "mode": null,
+      "temperature": null,
+      "pressure": null,
+      "minutes": null,
+      "note": "Соли обережно: соєвий соус уже солоний.",
+      "verified": true
+    },
+    {
+      "stage": "Етап 1. Маринування",
+      "text": "Перемішати крильця з маринадом, накрити й поставити в холодильник.",
+      "mode": null,
+      "temperature": null,
+      "pressure": null,
+      "minutes": 60,
+      "minutesMax": 120,
+      "note": "Час: 1–2 год (очікування, не активна робота).",
+      "verified": true
+    },
+    {
+      "stage": "Етап 2. Соус",
+      "text": "Розтопити в чаші масло, додати витиснутий часник і прогріти.",
+      "mode": "Sear/Sauté",
+      "temperature": "2",
+      "pressure": null,
+      "minutes": 1,
+      "note": "Таймер у Sear/Sauté не налаштовується: засікай час самостійно.",
+      "verified": false
+    },
+    {
+      "stage": "Етап 2. Соус",
+      "text": "Додати томатну пасту, цукор, сіль, гострий і чорний перець. Прогріти, помішуючи, доки цукор розчиниться.",
+      "mode": "Sear/Sauté",
+      "temperature": "2",
+      "pressure": null,
+      "minutes": 3,
+      "minutesMax": 5,
+      "verified": false
+    },
+    {
+      "stage": "Етап 2. Соус",
+      "text": "Вимкнути режим кнопкою START/STOP, перелити соус у миску, а чашу вимити й витерти.",
+      "mode": null,
+      "temperature": null,
+      "pressure": null,
+      "minutes": null,
+      "note": "Чаша гаряча: бери її в прихватках.",
+      "verified": true
+    },
+    {
+      "stage": "Етап 3. Крильця",
+      "text": "Вставити в чашу кошик Cook & Crisp із дифузором. Вийняти крильця з маринаду, дати йому стекти й викласти крильця в кошик по можливості одним шаром.",
+      "mode": null,
+      "temperature": null,
+      "pressure": null,
+      "minutes": null,
+      "note": "1 кг, імовірно, доведеться готувати у 2 партії.",
+      "verified": true
+    },
+    {
+      "stage": "Етап 3. Крильця",
+      "text": "Закрити кришку й готувати. Посередині часу перевернути крильця.",
+      "mode": "Air Fry",
+      "temperature": "200 °C",
+      "pressure": null,
+      "minutes": 24,
+      "minutesMax": 28,
+      "valve": "VENT",
+      "note": "Час на одну партію. Повзунок SmartLid — у положенні AIR FRY/HOB. Стеж: мед швидко підгоряє.",
+      "verified": false
+    },
+    {
+      "stage": "Етап 3. Крильця",
+      "text": "Перевірити готовність: усередині має бути щонайменше 75 °C.",
+      "mode": null,
+      "temperature": null,
+      "pressure": null,
+      "minutes": null,
+      "verified": false
+    },
+    {
+      "stage": "Етап 3. Крильця",
+      "text": "Подати з соусом окремо або перемішати крильця з соусом.",
+      "mode": null,
+      "temperature": null,
+      "pressure": null,
+      "minutes": null,
+      "verified": true
+    }
+  ],
+  "tips": [
+    "Маринад із-під сирого м'яса не використовуй як соус."
+  ],
+  "image": "images/kuriachi-krylcia.jpg"
+}
