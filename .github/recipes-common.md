@@ -11,7 +11,7 @@
 | На Вогні | `open-fire` | [`open-fire-recipes.md`](open-fire-recipes.md) | Боґрач |
 | На Плиті | `stovetop` | [`stovetop-recipes.md`](stovetop-recipes.md) | Борщ український класичний з пампушками |
 | У Духовці | `oven` | ще немає | — |
-| Солодке | `baking` | ще немає | — |
+| Солодке | `baking` | [`baking-recipes.md`](baking-recipes.md) | Пампушки з джемом |
 | Холодні Страви | `cold-dishes` | [`cold-dishes-recipes.md`](cold-dishes-recipes.md) | Кутя багата |
 | Напої | `drinks` | ще немає | — |
 | Інше | `other` | ще немає | — |

@@ -1,6 +1,6 @@
 /* CookBook Service Worker.
  * Bump CACHE_VERSION whenever any file in APP_SHELL (or recipes.json) changes. */
-const CACHE_VERSION = 'v62';
+const CACHE_VERSION = 'v64';
 const CACHE_PREFIX = 'cookbook-';
 const OLD_CACHE_PREFIX = 'ninjacookbook-';
 const SHELL_CACHE = `${CACHE_PREFIX}shell-${CACHE_VERSION}`;
@@ -41,7 +41,29 @@ const APP_SHELL = [
   'images/borshch-multicooker.jpg',
   'images/kulish.jpg',
   'images/hrybna-yushka.jpg',
-  'images/kutya.jpg'
+  'images/kutya.jpg',
+  'images/borshch.jpg',
+  'images/chasnykovyi-sous.jpg',
+  'images/hrin-do-myasa.jpg',
+  'images/kapusta-delikatesna.jpg',
+  'images/marynovani-oseledtsevi-kruchenyky.jpg',
+  'images/myaso-z-medom-v-pyvi.jpg',
+  'images/oladky-z-yabluk.jpg',
+  'images/openky-v-smetani.jpg',
+  'images/pampushky-z-dzhemom.jpg',
+  'images/pasta-orso.jpg',
+  'images/pechinka-po-berlinsky.jpg',
+  'images/pechinkovyi-tort.jpg',
+  'images/pure-kvasoli.jpg',
+  'images/salat-kleopatry.jpg',
+  'images/shynka-z-hrinom.jpg',
+  'images/shynkovi-zavyvantsi.jpg',
+  'images/yalovychyj-yazyk.jpg',
+  'images/buliion-z-domashnoi-kurky.jpg',
+  'images/kuriachi-krylcia.jpg',
+  'images/lviv-syrnyk-v-shokoladnomu-tisti.jpg',
+  'images/lviv-syrnyk-z-makom.jpg',
+  'images/morozyvo.jpg'
 ];
 
 const scopeUrl = (path) => new URL(path, self.registration.scope).href;
