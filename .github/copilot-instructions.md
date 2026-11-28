@@ -121,4 +121,4 @@ The structure may change if technically justified.
 - Never inventing data still applies to all categories.
 
 ## Multicooker recipe rules (`multicooker`, «Мультиварка»)
-- **Лавровий лист, чорний і духмяний перець ніколи не готувати під тиском!** Never add them (including as part of a marinade or spice mix that goes into a pressure step) before or during a pressure-cooking step. Add them after the pressure is released.
+- **Лавровий лист ніколи не готувати під тиском!** Never add it (including as part of a marinade or spice mix that goes into a pressure step) before or during a pressure-cooking step. Add it after the pressure is released.
