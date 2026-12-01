@@ -1,0 +1,71 @@
+{
+  "id": "hrynivka",
+  "title": "Хринівка",
+  "category": "drinks",
+  "description": "Гірка настоянка на горілці з хроном, дубом і прянощами: перцем, духмяним перцем і гвоздикою. Настоюється 2 тижні.",
+  "servings": null,
+  "prepMinutes": 10,
+  "cookMinutes": null,
+  "difficulty": "easy",
+  "tags": [
+    "настоянка",
+    "хрін",
+    "горілка",
+    "алкоголь",
+    "напій"
+  ],
+  "ingredients": [
+    {
+      "name": "Горілка",
+      "amount": 2,
+      "unit": "л",
+      "note": null
+    },
+    {
+      "name": "Хрін",
+      "amount": 60,
+      "amountMax": 100,
+      "unit": "г",
+      "note": "у записі: 60 (100) г"
+    },
+    {
+      "name": "Дуб",
+      "amount": 8,
+      "unit": "ч. л.",
+      "note": "так у записі"
+    },
+    {
+      "name": "Перець чорний",
+      "amount": 1,
+      "unit": "ч. л.",
+      "note": null
+    },
+    {
+      "name": "Духмяний перець",
+      "amount": 1,
+      "unit": "ч. л.",
+      "note": null
+    },
+    {
+      "name": "Гвоздика",
+      "amount": 3,
+      "amountMax": 4,
+      "unit": "шт.",
+      "note": null
+    }
+  ],
+  "steps": [
+    {
+      "stage": "Етап 1. Настоювання",
+      "text": "Усе змішати й потрусити."
+    },
+    {
+      "stage": "Етап 1. Настоювання",
+      "text": "Настоювати.",
+      "minutes": 20160,
+      "note": "Час: 2 тижні (очікування, не активна робота)."
+    }
+  ],
+  "tips": [],
+  "image": "images/hrynivka.jpg"
+}
