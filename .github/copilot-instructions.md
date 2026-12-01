@@ -46,6 +46,7 @@ The structure may change if technically justified.
 - **Never invent technical data.** Cooking modes, pressure, temperatures, and times come only from files in `docs/` (the OL650EU manual) or from the user's own recipe.
 - If data is missing, set `"verified": false` on that step and list it in the final report. Never guess.
 - If `docs/` is empty, do not invent modes. Use the most generic fields and mark all technical parameters `"verified": false`.
+- `prepMinutes` / `cookMinutes` may be an approximate total estimated from the steps when the author gives none (parallel work is not counted twice). Step times and all device parameters still follow the rules above.
 - Do not add fictitious recipes to fill the UI.
 
 ### Recipe schema (`data/recipes.json`)
@@ -114,9 +115,11 @@ The structure may change if technically justified.
 - Recipes outside `multicooker`: first read `.github/recipes-common.md`, then the category guide:
   - `open-fire` («На Вогні»): `.github/open-fire-recipes.md`
   - `stovetop` («На Плиті»): `.github/stovetop-recipes.md`
+  - `oven` («У Духовці»): `.github/oven-recipes.md`
   - `cold-dishes` («Холодні Страви»): `.github/cold-dishes-recipes.md`
   - `baking` («Солодке»): `.github/baking-recipes.md`
   - `drinks` («Напої»): `.github/drinks-recipes.md`
+  - `other` («Інше»): `.github/other-recipes.md`
   - a category with no guide yet: follow "Перший рецепт у новій категорії" in `.github/recipes-common.md`.
 - For these recipes the guides override the "Data integrity", "Recipe schema" and "Safety" sections where they conflict: no OL650EU checks, and no `mode`, `pressure`, `valve`, `verified` or empty fields in steps (`open-fire` also has no `temperature`). `tools/build_recipes.py` enforces this.
 - Never inventing data still applies to all categories.
