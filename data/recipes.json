@@ -3128,7 +3128,7 @@
     {
       "id": "lviv-syrnyk-v-shokoladnomu-tisti",
       "title": "Львівський сирник у шоколадному тісті",
-      "category": "oven",
+      "category": "baking",
       "description": "Сирник із ніжною сирною масою між двома шарами шоколадного тіста. Випікається в духовці й охолоджується в ній же.",
       "servings": null,
       "prepMinutes": null,
@@ -3284,7 +3284,7 @@
     {
       "id": "lviv-syrnyk-z-makom",
       "title": "Львівський сирник з маком",
-      "category": "oven",
+      "category": "baking",
       "description": "Сирник із маковим нижнім шаром і сирною масою з родзинками та лимонною цедрою. Охололий поливається шоколадною помадкою й притрушується цукровою пудрою.",
       "servings": null,
       "prepMinutes": null,

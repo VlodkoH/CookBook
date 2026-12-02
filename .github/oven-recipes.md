@@ -4,7 +4,7 @@
 
 Спершу прочитай [спільні правила](recipes-common.md): там поля рецепта, інгредієнти, фото, додавання, редагування й безпека. Тут — лише особливості категорії.
 
-**Золотий стандарт:** [`data/recipes/lviv-syrnyk-z-makom.json`](../data/recipes/lviv-syrnyk-z-makom.json) — «Львівський сирник з маком». З нього беруться структура, стиль і подання часу та температури. Ще один приклад — [`data/recipes/lviv-syrnyk-v-shokoladnomu-tisti.json`](../data/recipes/lviv-syrnyk-v-shokoladnomu-tisti.json).
+**Золотий стандарт:** [`data/recipes/lviv-syrnyk-z-makom.json`](../data/recipes/lviv-syrnyk-z-makom.json) — «Львівський сирник з маком». З нього беруться структура, стиль і подання часу та температури. Сам рецепт тепер у категорії «Солодке», але як приклад формату для духовки він чинний.
 
 ## 1. Що уточнити в автора
 
