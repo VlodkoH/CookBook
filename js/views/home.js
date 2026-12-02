@@ -12,6 +12,7 @@ const el = {
   list: document.getElementById('search-list'),
   blocks: document.getElementById('home-blocks'),
   categories: document.getElementById('category-list'),
+  total: document.getElementById('recipe-total'),
   favorites: document.getElementById('favorites-list'),
   recent: document.getElementById('recent-list'),
   clearRecent: document.getElementById('btn-clear-recent'),
@@ -70,7 +71,13 @@ function renderSearch() {
 
 function renderCategories() {
   const all = getAllRecipes();
-  el.categories.innerHTML = getCategories().map((c) => {
+  const categories = getCategories();
+  const categoryIds = new Set(categories.map((c) => c.id));
+  // Count only recipes shown in categories, so the total equals the sum of category counts.
+  const total = all.filter((r) => categoryIds.has(r.category)).length;
+  el.total.textContent = `У книзі ${total} ${plural(total, ['рецепт', 'рецепти', 'рецептів'])}`;
+  el.total.classList.toggle('hidden', total === 0);
+  el.categories.innerHTML = categories.map((c) => {
     const count = all.filter((r) => r.category === c.id).length;
     const name = escapeHtml(c.name);
     const icon = categoryIconHtml(c, 'category__icon');
