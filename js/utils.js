@@ -37,10 +37,9 @@ export function scaleAmount(amount, factor, unit) {
 export function formatNumber(value) {
   if (value === null || value === undefined) return '';
   if (Number.isInteger(value)) return String(value);
-  if (Math.abs(value % 1 - 0.5) < 1e-9) {
-    const whole = Math.floor(value);
-    return whole === 0 ? '½' : `${whole}½`;
-  }
+  const whole = Math.floor(value);
+  const fraction = { 0.25: '¼', 0.5: '½', 0.75: '¾' }[Math.round((value - whole) * 1e6) / 1e6];
+  if (fraction) return whole === 0 ? fraction : `${whole}${fraction}`;
   return String(value).replace('.', ',');
 }
 

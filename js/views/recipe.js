@@ -1,6 +1,7 @@
 import { getCategory, isSeedRecipe, hasOverride } from '../data.js';
 import { addRecent, getChecked, setChecked, deleteUserRecipe, saveUserRecipe, saveOverride, deleteOverride } from '../storage.js';
 import { escapeHtml, formatMinutes, formatNumber, plural, scaleAmount } from '../utils.js';
+import { measureHint } from '../measures.js';
 import { categoryIconHtml, favButtonHtml, imageSrc } from '../components.js';
 import { wakeLockSupported, setWakeLock, isActive as wakeLockActive } from '../wakelock.js';
 import { editFormHtml, editBarHtml, viewBarHtml, handleRowClick, readEditForm } from './recipe-edit.js';
@@ -17,11 +18,11 @@ let editing = false;
 let callbacks = {};
 
 function amountText(ingredient, factor) {
-  if (ingredient.amount === null) return '';
+  if (ingredient.amount === null) return null;
   const min = scaleAmount(ingredient.amount, factor, ingredient.unit);
   const max = ingredient.amountMax !== null ? scaleAmount(ingredient.amountMax, factor, ingredient.unit) : null;
   const value = max !== null && max !== min ? `${formatNumber(min)}–${formatNumber(max)}` : formatNumber(min);
-  return `${value}${ingredient.unit ? ' ' + ingredient.unit : ''}`;
+  return { text: `${value}${ingredient.unit ? ' ' + ingredient.unit : ''}`, hint: measureHint(ingredient.name, ingredient.unit, min, max) };
 }
 
 function ingredientsHtml() {
@@ -34,7 +35,7 @@ function ingredientsHtml() {
       <input type="checkbox" id="${id}" data-ing="${i}" ${checked.has(i) ? 'checked' : ''}>
       <label for="${id}">
         <span class="ingredient__name">${escapeHtml(ing.name)}</span>
-        ${amount ? `<span class="ingredient__amount">${escapeHtml(amount)}</span>` : ''}
+        ${amount ? `<span class="ingredient__amount">${escapeHtml(amount.text)}${amount.hint ? ` <span class="ingredient__hint">(${escapeHtml(amount.hint)})</span>` : ''}</span>` : ''}
         ${ing.note ? `<span class="ingredient__note">${escapeHtml(ing.note)}</span>` : ''}
       </label>
     </li>`;

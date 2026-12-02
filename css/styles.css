@@ -436,6 +436,10 @@ a.category:hover { border-color: var(--accent); transform: translateY(-2px); }
 .ingredient input:checked + label .ingredient__amount { text-decoration: line-through; color: var(--muted); }
 .ingredient__name { font-weight: 600; }
 .ingredient__amount { font-weight: 700; white-space: nowrap; text-align: right; }
+.ingredient__hint { font-weight: 500; color: var(--muted); }
+@media (max-width: 599px) {
+  .ingredient__hint { display: block; font-size: .85rem; }
+}
 .ingredient__note { grid-column: 2 / span 2; font-size: .85rem; color: var(--muted); }
 
 .stage-title { font-size: 1.1rem; margin: 20px 0 10px; color: var(--link); }
