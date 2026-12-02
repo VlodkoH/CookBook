@@ -1,6 +1,6 @@
 /* CookBook Service Worker.
  * Bump CACHE_VERSION whenever any file in APP_SHELL (or recipes.json) changes. */
-const CACHE_VERSION = 'v67';
+const CACHE_VERSION = 'v68';
 const CACHE_PREFIX = 'cookbook-';
 const OLD_CACHE_PREFIX = 'ninjacookbook-';
 const SHELL_CACHE = `${CACHE_PREFIX}shell-${CACHE_VERSION}`;
@@ -20,6 +20,7 @@ const APP_SHELL = [
   'js/storage.js',
   'js/theme.js',
   'js/utils.js',
+  'js/measures.js',
   'js/components.js',
   'js/wakelock.js',
   'js/add-recipe.js',
