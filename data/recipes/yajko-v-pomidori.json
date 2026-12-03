@@ -1,0 +1,132 @@
+{
+  "id": "yajko-v-pomidori",
+  "title": "Яєчня в помідорах",
+  "category": "multicooker",
+  "description": "Помідори, начинені шинкою та яйцем, запечені в режимі Bake в Ninja Foodi SmartLid OL650EU. Ситний і легкий сніданок, який подають, посипавши зеленню.",
+  "servings": 2,
+  "prepMinutes": 10,
+  "cookMinutes": 20,
+  "difficulty": "easy",
+  "tags": [
+    "яєчня",
+    "яйця",
+    "помідори",
+    "шинка",
+    "сніданок"
+  ],
+  "ingredients": [
+    {
+      "name": "Помідори",
+      "amount": 2,
+      "unit": "шт.",
+      "note": null
+    },
+    {
+      "name": "Яйця",
+      "amount": 2,
+      "unit": "шт.",
+      "note": null
+    },
+    {
+      "name": "Шинка",
+      "amount": 50,
+      "unit": "г",
+      "note": "дрібно нарізати"
+    },
+    {
+      "name": "Кріп або зелена цибуля",
+      "amount": 4,
+      "unit": "гілочки",
+      "note": "до подачі"
+    },
+    {
+      "name": "Масло вершкове або олія",
+      "amount": null,
+      "unit": null,
+      "note": "для змащування"
+    },
+    {
+      "name": "Сіль",
+      "amount": null,
+      "unit": null,
+      "note": "до смаку"
+    },
+    {
+      "name": "Перець",
+      "amount": null,
+      "unit": null,
+      "note": "до смаку"
+    }
+  ],
+  "steps": [
+    {
+      "stage": "Етап 1. Підготовка",
+      "text": "Помідори вимити й обсушити. У кожного зрізати плодоніжку й акуратно ложечкою вибрати м'якоть.",
+      "mode": null,
+      "temperature": null,
+      "pressure": null,
+      "minutes": null,
+      "verified": true
+    },
+    {
+      "stage": "Етап 1. Підготовка",
+      "text": "Помідори зсередини злегка посолити й змастити маслом.",
+      "mode": null,
+      "temperature": null,
+      "pressure": null,
+      "minutes": null,
+      "verified": true
+    },
+    {
+      "stage": "Етап 1. Підготовка",
+      "text": "Змастити чашу вершковим маслом і поставити в неї помідори.",
+      "mode": null,
+      "temperature": null,
+      "pressure": null,
+      "minutes": null,
+      "note": "Металевим посудом і ложками в чаші не користуйся: вони дряпають антипригарне покриття.",
+      "verified": true
+    },
+    {
+      "stage": "Етап 1. Підготовка",
+      "text": "Шинку дрібно нарізати й покласти трохи в кожен помідор.",
+      "mode": null,
+      "temperature": null,
+      "pressure": null,
+      "minutes": null,
+      "verified": true
+    },
+    {
+      "stage": "Етап 1. Підготовка",
+      "text": "У кожен помідор розбити яйце так, щоб не пошкодити жовток. Посолити й поперчити.",
+      "mode": null,
+      "temperature": null,
+      "pressure": null,
+      "minutes": null,
+      "verified": true
+    },
+    {
+      "stage": "Етап 2. Запікання",
+      "text": "Встановити чашу в основу мультиварки й перемістити повзунок SmartLid у положення AIR FRY/HOB. Обрати диском режим Bake, встановити температуру й час, натиснути START/STOP та закрити кришку.",
+      "mode": "Bake",
+      "temperature": "180 °C",
+      "pressure": null,
+      "minutes": 20,
+      "valve": "VENT",
+      "note": "Температуру й час узято з рецепта для духовки (180 °C, 20 хв); у мультиварці їх не перевіряли. Діапазон Bake за інструкцією: 120–210 °C. Під кінець перевір, чи схопився білок; за потреби додай кілька хвилин.",
+      "verified": false
+    },
+    {
+      "stage": "Етап 3. Подача",
+      "text": "Обережно вийняти помідори й посипати рубаною зеленню.",
+      "mode": null,
+      "temperature": null,
+      "pressure": null,
+      "minutes": null,
+      "note": "Чашу бери тільки за ручки в прихватках: вона дуже гаряча.",
+      "verified": true
+    }
+  ],
+  "tips": [],
+  "image": "images/yajko-v-pomidori.jpg"
+}
