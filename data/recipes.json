@@ -7632,6 +7632,155 @@
       "image": "images/sup-z-lososem.jpg"
     },
     {
+      "id": "teliatyna-u-vyni-multicooker",
+      "title": "Телятина у вині (мультиварка)",
+      "category": "multicooker",
+      "description": "Телятина з ноги, обсмажена в режимі Sear/Sauté і протушкована під тиском у сухому вині з кмином у Ninja Foodi SmartLid OL650EU. Подається тонкими скибками з розтопленим маслом і петрушкою; основа — рецепт із газети «Молода Галичина» (квітень 2001).",
+      "servings": 1,
+      "prepMinutes": 10,
+      "cookMinutes": 60,
+      "difficulty": "easy",
+      "tags": [
+        "телятина",
+        "м'ясо",
+        "вино",
+        "під тиском"
+      ],
+      "ingredients": [
+        {
+          "name": "Телятина (нога)",
+          "amount": 300,
+          "unit": "г",
+          "note": null
+        },
+        {
+          "name": "Олія",
+          "amount": 50,
+          "unit": "г",
+          "note": "для обсмаження"
+        },
+        {
+          "name": "Кмин",
+          "amount": 2,
+          "unit": "г",
+          "note": "товчений; до смаку"
+        },
+        {
+          "name": "Сіль",
+          "amount": null,
+          "unit": null,
+          "note": "до смаку"
+        },
+        {
+          "name": "Вино сухе",
+          "amount": 0.5,
+          "unit": "пляшки",
+          "note": "рідини в чаші має бути не менше 250 мл"
+        },
+        {
+          "name": "Масло вершкове",
+          "amount": 100,
+          "unit": "г",
+          "note": "розтопити; до подачі"
+        },
+        {
+          "name": "Петрушка",
+          "amount": 1,
+          "unit": "пучок",
+          "note": "до подачі"
+        }
+      ],
+      "steps": [
+        {
+          "stage": "Етап 1. Обсмаження",
+          "text": "Встановити чашу в основу, перемістити повзунок SmartLid у положення AIR FRY/HOB, обрати диском Sear/Sauté, налити олію й натиснути START/STOP, щоб розігріти.",
+          "mode": "Sear/Sauté",
+          "temperature": "Hi 5",
+          "pressure": null,
+          "minutes": null,
+          "note": "Кришка відкрита. Рівень вогню в рецепті не вказано: Hi 5 — найсильніший рівень Sear/Sauté. Таймер у Sear/Sauté не налаштовується.",
+          "verified": false
+        },
+        {
+          "stage": "Етап 1. Обсмаження",
+          "text": "Обсмажити м'ясо з усіх боків.",
+          "mode": "Sear/Sauté",
+          "temperature": "Hi 5",
+          "pressure": null,
+          "minutes": null,
+          "note": "Тримай руки й обличчя подалі від чаші: гаряча олія бризкає. Час обсмаження в рецепті не вказано.",
+          "verified": false
+        },
+        {
+          "stage": "Етап 1. Обсмаження",
+          "text": "Додати товчений кмин і сіль та залити м'ясо вином. Вимкнути Sear/Sauté кнопкою START/STOP.",
+          "mode": null,
+          "temperature": null,
+          "pressure": null,
+          "minutes": null,
+          "note": "Для готування під тиском у чаші має бути не менше 250 мл рідини. Якщо вина менше, долий воду.",
+          "verified": true
+        },
+        {
+          "stage": "Етап 2. Під тиском",
+          "text": "Перемістити повзунок SmartLid у положення PRESSURE, повернути клапан у SEAL, обрати Pressure Cook, тиск High, встановити час і натиснути START/STOP.",
+          "mode": "Pressure Cook",
+          "temperature": null,
+          "pressure": "High (HI)",
+          "minutes": 20,
+          "minutesMax": 40,
+          "valve": "SEAL",
+          "note": "Не заповнюй чашу вище лінії PRESSURE MAX. Час 20–40 хв узято з таблиці режимів для м'яса загалом; для 300 г телячої ноги його не перевірено, тож почни з 20 хв.",
+          "verified": false
+        },
+        {
+          "stage": "Етап 2. Під тиском",
+          "text": "Дати тиску знизитися природним чином.",
+          "mode": "Natural Release",
+          "temperature": null,
+          "pressure": null,
+          "minutes": 20,
+          "note": "Може тривати й довше. Відкривай кришку, коли з'явиться OPn, нахиляючи її від себе.",
+          "verified": true
+        },
+        {
+          "stage": "Етап 2. Під тиском",
+          "text": "Перевірити готовність м'яса.",
+          "mode": null,
+          "temperature": null,
+          "pressure": null,
+          "minutes": null,
+          "note": "Якщо м'ясо ще тверде, готуй під тиском ще кілька хвилин.",
+          "verified": true
+        },
+        {
+          "stage": "Етап 3. Соус і подача",
+          "text": "Вийняти м'ясо. За бажанням увімкнути Sear/Sauté й уварити сік, у якому тушкувалося м'ясо, до потрібної густоти.",
+          "mode": "Sear/Sauté",
+          "temperature": "Hi 5",
+          "pressure": null,
+          "minutes": null,
+          "note": "Цей крок замінює поливання м'яса соком у духовці. Кришка відкрита, таймер не налаштовується.",
+          "verified": false
+        },
+        {
+          "stage": "Етап 3. Соус і подача",
+          "text": "Порізати м'ясо тонкими скибками, полити розтопленим маслом і посипати петрушкою.",
+          "mode": null,
+          "temperature": null,
+          "pressure": null,
+          "minutes": null,
+          "note": "Чашу й кришку бери лише за ручки в прихватках: вони дуже гарячі.",
+          "verified": true
+        }
+      ],
+      "tips": [
+        "Оригінальний рецепт готується в духовці: див. «Телятина, запечена у вині».",
+        "Під тиском не заповнюй чашу вище лінії PRESSURE MAX."
+      ],
+      "image": "images/teliatyna-u-vyni.jpg"
+    },
+    {
       "id": "teliatyna-u-vyni",
       "title": "Телятина, запечена у вині",
       "category": "oven",
