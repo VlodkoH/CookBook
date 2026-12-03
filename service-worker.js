@@ -1,6 +1,6 @@
 /* CookBook Service Worker.
  * Bump CACHE_VERSION whenever any file in APP_SHELL (or recipes.json) changes. */
-const CACHE_VERSION = 'v73';
+const CACHE_VERSION = 'v74';
 const CACHE_PREFIX = 'cookbook-';
 const OLD_CACHE_PREFIX = 'ninjacookbook-';
 const SHELL_CACHE = `${CACHE_PREFIX}shell-${CACHE_VERSION}`;
@@ -98,7 +98,9 @@ const APP_SHELL = [
   'images/biskvit-yabluchnyj.jpg',
   'images/yabluchnyi-pyrih.jpg',
   'images/tort-yabluchnyi-shvydkyi.jpg',
-  'images/ohirky-malosolni.jpg'
+  'images/ohirky-malosolni.jpg',
+  'images/vyno.jpg',
+  'images/horilka-domashnya.jpg'
 ];
 
 const scopeUrl = (path) => new URL(path, self.registration.scope).href;
