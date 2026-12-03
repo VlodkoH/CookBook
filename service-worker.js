@@ -1,6 +1,6 @@
 /* CookBook Service Worker.
  * Bump CACHE_VERSION whenever any file in APP_SHELL (or recipes.json) changes. */
-const CACHE_VERSION = 'v71';
+const CACHE_VERSION = 'v72';
 const CACHE_PREFIX = 'cookbook-';
 const OLD_CACHE_PREFIX = 'ninjacookbook-';
 const SHELL_CACHE = `${CACHE_PREFIX}shell-${CACHE_VERSION}`;
@@ -84,7 +84,21 @@ const APP_SHELL = [
   'images/hek-z-ovochamy.jpg',
   'images/tort-z-lososya-ta-shpynatu.jpg',
   'images/sup-z-lososem.jpg',
-  'images/korop-z-fenhelem.jpg'
+  'images/korop-z-fenhelem.jpg',
+  'images/kartoplia-pechena-po-seliansky.jpg',
+  'images/kyshka.jpg',
+  'images/marynad-dlia-miasa.jpg',
+  'images/krylcia-v-medovomu-marynadi.jpg',
+  'images/makivnyk.jpg',
+  'images/skumbriia-u-folzi.jpg',
+  'images/paska-babka-pukhka.jpg',
+  'images/paska-zbirna.jpg',
+  'images/pampushky-iz-syrnoho-tista.jpg',
+  'images/teliatyna-u-vyni.jpg',
+  'images/biskvit-yabluchnyj.jpg',
+  'images/yabluchnyi-pyrih.jpg',
+  'images/tort-yabluchnyi-shvydkyi.jpg',
+  'images/ohirky-malosolni.jpg'
 ];
 
 const scopeUrl = (path) => new URL(path, self.registration.scope).href;
